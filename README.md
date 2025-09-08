@@ -1,2 +1,2 @@
-# Tablero-TI_MSP-MAYORISTA
-Tablero TI_MSP MAYORISTA
+# Tablero-TI_Mps-MAYORISTA
+Tablero TI_Mps MAYORISTA
